@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="#000">
+  <!-- person -->
+  <circle cx="330" cy="400" r="140"/>
+  <path d="M110 880 c0-170 100-280 220-280 s220 110 220 280 z"/>
+  <!-- server stack -->
+  <rect x="520" y="90" width="420" height="120" rx="28"/>
+  <rect x="520" y="255" width="420" height="120" rx="28"/>
+  <rect x="520" y="420" width="420" height="120" rx="28"/>
+  <circle cx="860" cy="150" r="26" fill="#fff"/>
+  <circle cx="860" cy="315" r="26" fill="#fff"/>
+  <circle cx="860" cy="480" r="26" fill="#fff"/>
+  <!-- disable sign -->
+  <circle cx="680" cy="740" r="190" fill="#fff"/>
+  <circle cx="680" cy="740" r="150"/>
+  <rect x="545" y="705" width="270" height="70" rx="10" fill="#fff" transform="rotate(-45 680 740)"/>
+</svg>

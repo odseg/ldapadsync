@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>ldapadsync</id>
+    <name>LDAP AD Disabled Users Sync</name>
+    <summary>Синхронизация заблокированных пользователей Active Directory с Nextcloud</summary>
+    <description><![CDATA[
+        Проверяет атрибут userAccountControl в Active Directory для всех LDAP-пользователей.
+        Если учётная запись отключена в AD (бит ACCOUNTDISABLE) — пользователь отключается в Nextcloud.
+        Опционально включает обратно, если учётка снова активна в AD.
+
+        Ручной запуск:  occ ldapadsync:run
+        Фоновая задача: запускается автоматически раз в час через cron Nextcloud.
+    ]]></description>
+    <version>1.0.0</version>
+    <licence>agpl</licence>
+    <author>Local admin</author>
+    <namespace>LdapAdSync</namespace>
+    <category>integration</category>
+    <settings>
+        <admin>OCA\LdapAdSync\Settings\Admin</admin>
+        <admin-section>OCA\LdapAdSync\Settings\AdminSection</admin-section>
+    </settings>
+    <commands>
+        <command>OCA\LdapAdSync\Command\SyncDisabled</command>
+    </commands>
+    <background-jobs>
+        <job>OCA\LdapAdSync\BackgroundJob\SyncDisabledJob</job>
+    </background-jobs>
+    <dependencies>
+        <nextcloud min-version="30" max-version="34"/>
+        <app>user_ldap</app>
+        <php min-version="8.1"/>
+    </dependencies>
+</info>
