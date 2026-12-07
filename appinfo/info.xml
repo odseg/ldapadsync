@@ -12,7 +12,7 @@
         Ручной запуск:  occ ldapadsync:run
         Фоновая задача: запускается автоматически раз в час через cron Nextcloud.
     ]]></description>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <licence>agpl</licence>
     <author>Local admin</author>
     <namespace>LdapAdSync</namespace>
@@ -28,7 +28,7 @@
         <job>OCA\LdapAdSync\BackgroundJob\SyncDisabledJob</job>
     </background-jobs>
     <dependencies>
-        <nextcloud min-version="30" max-version="34"/>
+        <nextcloud min-version="30" max-version="35"/>
         <app>user_ldap</app>
         <php min-version="8.1"/>
     </dependencies>
