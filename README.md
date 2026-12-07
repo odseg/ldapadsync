@@ -19,9 +19,9 @@
 
 ## Требования
 
-- Nextcloud 30–34 (протестировано на Nextcloud Hub 26 Spring / 34.0.5)
+- Nextcloud 30–35 (протестировано на Nextcloud Hub 26 Spring / 34.0.5; совместимость с Hub 26 Summer / 35 проверена по API stable35)
 - Приложение `user_ldap` (LDAP user and group backend), настроенное на Active Directory
-- PHP ≥ 8.1
+- PHP ≥ 8.1 (для Nextcloud 35 требуется PHP ≥ 8.3 — это требование самого сервера)
 
 ## Установка
 
